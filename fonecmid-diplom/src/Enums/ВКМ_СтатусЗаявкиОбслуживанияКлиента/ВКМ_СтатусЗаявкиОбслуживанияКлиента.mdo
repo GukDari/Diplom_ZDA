@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bfef0290-1cf6-495f-9545-90e3ade0f266">
+  <producedTypes>
+    <refType typeId="7912b3d5-430a-4bcf-8411-26f875188654" valueTypeId="af48d94e-2841-4a48-a614-aaee23784d03"/>
+    <listType typeId="a277ff2a-f9e0-45f1-a8fb-62749628bec3" valueTypeId="d90e875c-f654-43b6-b555-ac2230bc61da"/>
+    <managerType typeId="96a620bb-1411-41c9-9a55-156fa1ef3e41" valueTypeId="4ba2c61d-c34e-4aa4-9d58-8b754f4f5af2"/>
+  </producedTypes>
+  <name>ВКМ_СтатусЗаявкиОбслуживанияКлиента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус заявки обслуживания клиента</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="56774fad-594b-4a83-bbfe-767252113f3b">
+    <name>Выполнено</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнено</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="19858a94-6679-4457-a300-b0ba318e1227">
+    <name>НаИсполнении</name>
+    <synonym>
+      <key>ru</key>
+      <value>На исполнении</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

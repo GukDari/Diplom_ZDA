@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bfdd969e-c761-47c7-9fdf-21ec44a1f163">
+  <producedTypes>
+    <objectType typeId="77f65ae8-5883-43db-a214-7dd4028fda44" valueTypeId="d8b2b326-c615-470f-92ed-8854c621a5dd"/>
+    <refType typeId="75bcdc8f-eb56-45e3-991b-8cf404873f01" valueTypeId="8c22019a-d1f4-4dbb-8a70-3833788eed70"/>
+    <selectionType typeId="ca4d7653-1ced-4a0b-843f-b6d0e658d470" valueTypeId="0dfc3734-90c5-4838-b95c-fa08e03069b7"/>
+    <listType typeId="3e13c030-b0d4-4363-b574-5b74fd5b8a6e" valueTypeId="a433608b-1d09-493c-a3ba-39590d44eb88"/>
+    <managerType typeId="48f57384-0b46-4691-8ae4-6fd1088c97b3" valueTypeId="8a0c4b27-ff56-452d-a747-683c349df214"/>
+  </producedTypes>
+  <name>ВКМ_Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВКМ_Должности.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ВКМ_Должности.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="28d65cd9-0388-47b6-a0fc-929fd507ac4e">
+      <name>Директор</name>
+      <description>Директор</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="1d98e206-6116-4a44-b4c8-0577edfd2982">
+      <name>Специалист</name>
+      <description>Специалист</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+    <items id="948e0bb2-c101-40c0-9b69-101541f79881">
+      <name>Бухгалтер</name>
+      <description>Бухгалтер</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+    <items id="c7ebd4bc-9cda-4873-9d5b-1b02a80ca571">
+      <name>Менеджер</name>
+      <description>Менеджер</description>
+      <code xsi:type="core:StringValue">
+        <value>000000004</value>
+      </code>
+    </items>
+    <items id="2a76e365-9e14-423a-bba9-623180c40e6a">
+      <name>КадровикРасчетчик</name>
+      <description>Кадровик-расчетчик</description>
+      <code xsi:type="core:StringValue">
+        <value>000000005</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0ecd5891-92e7-4acf-92a6-ba9b7b1ecd78">
+  <name>ВКМ_ДобавлениеИзменениеДокументаНачисленияФиксированнойПремии</name>
+  <synonym>
+    <key>ru</key>
+    <value>ВКМ Добавление изменение документа начисления фиксированной премии</value>
+  </synonym>
+</mdclass:Role>

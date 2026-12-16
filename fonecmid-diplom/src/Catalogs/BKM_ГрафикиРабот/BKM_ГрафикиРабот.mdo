@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e77733ac-c28a-409d-9728-7e06729064aa">
+  <producedTypes>
+    <objectType typeId="5825558b-4c02-4435-b7d1-4d27f9dbeca0" valueTypeId="89ef7df4-55ee-4c59-b149-821ead2292a2"/>
+    <refType typeId="a76dc66f-e73d-49e8-a0f8-2a10dbda0a15" valueTypeId="1c2749f7-d0c9-4556-8d38-f31c02a8e0a8"/>
+    <selectionType typeId="cc0a6862-235b-49ef-8c05-5558e698c9cc" valueTypeId="0b165336-52cb-49f0-92b1-150cca4c1b5c"/>
+    <listType typeId="d5b86301-9061-4d2c-99e6-12958a1fae96" valueTypeId="42292e1b-b5a6-432c-b150-efe7598e23c1"/>
+    <managerType typeId="2e3dec45-a09d-4797-83c0-d9322c57ad70" valueTypeId="b5c316fe-33cc-4a59-a8e0-3c75621d7ac7"/>
+  </producedTypes>
+  <name>BKM_ГрафикиРабот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики работ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.BKM_ГрафикиРабот.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.BKM_ГрафикиРабот.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>График работ</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Графики работ</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="8cd6549d-cd17-4e25-8e1d-4666c84040ed">
+      <name>ОтпускКалендарныеДни</name>
+      <description>Отпуск календарные дни</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="affa1402-e8a7-4728-a05a-5039f2d6c27a">
+      <name>ПятидневнаяРабочаяНеделя</name>
+      <description>Пятидневная рабочая неделя</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

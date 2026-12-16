@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4ed36580-0e7f-4261-8721-749c4a88f73a">
+  <producedTypes>
+    <selectionType typeId="b46c709d-27e7-4586-9c93-2a2402585ab1" valueTypeId="bc645ade-4876-4b16-aa13-a978720978f7"/>
+    <listType typeId="7773d421-ac96-40b0-a953-9c508a7c5755" valueTypeId="2dc1d42c-eb53-4057-922c-91687d9b7871"/>
+    <managerType typeId="7c297e15-09d1-422d-8e22-a3a68fb64f90" valueTypeId="55348719-34bd-48ed-aec5-ca1843d1c421"/>
+    <recordSetType typeId="51dc9275-ddfe-4086-a1af-7cf615196a80" valueTypeId="01696965-6135-4cb3-a334-81d68ea89c2f"/>
+    <recordKeyType typeId="d7b0a42d-b04a-430b-9bed-4d14c1d1e792" valueTypeId="116628d1-89ba-4f02-84c2-88438e636a6d"/>
+    <recordType typeId="6ecda01d-9e2f-41a2-953e-fde0ed0ea458" valueTypeId="5240f2d7-8fe8-4ac0-a3ee-b5aceaa6f7ee"/>
+    <recordManagerType typeId="939b1e2b-8df2-4404-9aff-1d5d44208ad8" valueTypeId="adc13276-55c5-47ff-b08d-2ead553ba664"/>
+  </producedTypes>
+  <name>BKM_ГрафикиРабот</name>
+  <synonym>
+    <key>ru</key>
+    <value>Графики работ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>График работ</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Графики работ</value>
+  </listPresentation>
+  <resources uuid="8fcf63f2-8c63-432c-af21-5bf6bccda691">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:NumberValue">
+      <value>0.00</value>
+    </fillValue>
+  </resources>
+  <dimensions uuid="95896fda-a8e3-4bb8-b597-24159044205e">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="3b374183-a421-4435-af81-1a96dec843fb">
+    <name>ГрафикРабот</name>
+    <synonym>
+      <key>ru</key>
+      <value>График работ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.BKM_ГрафикиРабот</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

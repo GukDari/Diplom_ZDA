@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="80b6461a-372f-42dd-841a-518e40a78783">
+  <producedTypes>
+    <objectType typeId="3248a00c-222a-4bb6-86bf-82850477e883" valueTypeId="b272dc75-0386-481c-b425-74616d801e37"/>
+    <managerType typeId="1c633a39-d8e0-48d7-acc7-92650f5b7f99" valueTypeId="0a0b4a2d-5641-4fc1-83d2-00e3a3e9d442"/>
+  </producedTypes>
+  <name>ВКМ_ЗаполнениеГрафикаРабот</name>
+  <synonym>
+    <key>ru</key>
+    <value>ВКМ Заполнение графика работ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ВКМ_ЗаполнениеГрафикаРабот.Form.Форма</defaultForm>
+  <forms uuid="e4973238-9f58-4be1-838f-4722c235226c">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

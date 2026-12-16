@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c39fa05-e3dc-402f-b56f-89f5b3478c1c">
+  <producedTypes>
+    <selectionType typeId="a3928af9-bac0-4e34-82c7-376e2213d75a" valueTypeId="1ad2e6ef-c63e-41b9-88ea-7af3aacab682"/>
+    <listType typeId="840374bb-d821-42a5-bccb-81cd32b92bd5" valueTypeId="81f9f4a3-1557-482b-8186-5e8b14baef5d"/>
+    <managerType typeId="04aa7a0c-9059-4fb0-a59c-5a5d8a4b2f4f" valueTypeId="440423c5-da11-46f7-b24b-bfb08efc637d"/>
+    <recordSetType typeId="ab09400d-a6fc-47b3-89e4-ba3a18d8979a" valueTypeId="5afdacf8-c331-4231-8219-a31ea7e5c1ba"/>
+    <recordKeyType typeId="fd9309f4-d3b5-4a46-9214-5a485b2d23d3" valueTypeId="38e5a286-0357-4401-bc85-5aa05d523990"/>
+    <recordType typeId="40b5658b-3d26-457e-ae05-3e92fbff104b" valueTypeId="01c6e73b-0b78-4faa-b3eb-8b5fccbef673"/>
+  </producedTypes>
+  <name>ВКМ_УчетОтпусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет отпусков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="42b04fd0-383f-42a9-aaf6-93d11b25ddef">
+    <name>Значение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Значение</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="6a2ad69e-a969-44a8-a222-4d2041e437cc">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

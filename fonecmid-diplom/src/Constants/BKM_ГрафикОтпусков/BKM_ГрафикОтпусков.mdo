@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c57b1a4-93a8-4b43-ba59-6ab1544ff03c">
+  <producedTypes>
+    <managerType typeId="6c841432-8562-43fd-a3af-6a26cc8dca5d" valueTypeId="8cc2adaa-adcc-4f2b-b7c9-56d074ed679a"/>
+    <valueManagerType typeId="ad53bf72-5d40-4ce9-8c4a-3486908fdd38" valueTypeId="627327b5-a3c9-4c8a-84d1-fb9de06af6e3"/>
+    <valueKeyType typeId="9dda5a75-0c60-4b21-8af0-8dde6740dc1c" valueTypeId="ff7a3354-2dd1-4139-a472-db169deca9ac"/>
+  </producedTypes>
+  <name>BKM_ГрафикОтпусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>График отпусков</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>10</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

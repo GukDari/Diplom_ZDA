@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSet xsi:type="DataSetQuery">
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ссылка</dataPath>
+			<field>Ссылка</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПометкаУдаления</dataPath>
+			<field>ПометкаУдаления</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Номер</dataPath>
+			<field>Номер</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Дата</dataPath>
+			<field>Дата</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Проведен</dataPath>
+			<field>Проведен</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Год</dataPath>
+			<field>Год</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Комментарий</dataPath>
+			<field>Комментарий</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтпускаСотрудников.Ссылка</dataPath>
+			<field>ОтпускаСотрудников.Ссылка</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтпускаСотрудников.НомерСтроки</dataPath>
+			<field>ОтпускаСотрудников.НомерСтроки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтпускаСотрудников.Сотрудник</dataPath>
+			<field>ОтпускаСотрудников.Сотрудник</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтпускаСотрудников.ДатаНачала</dataPath>
+			<field>ОтпускаСотрудников.ДатаНачала</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтпускаСотрудников.ДатаОкончания</dataPath>
+			<field>ОтпускаСотрудников.ДатаОкончания</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОтпускаСотрудников.ОбщаяПродолжительностьОтпуска</dataPath>
+			<field>ОтпускаСотрудников.ОбщаяПродолжительностьОтпуска</field>
+		</field>
+		<field xsi:type="DataSetFieldNestedDataSet">
+			<dataPath>ОтпускаСотрудников</dataPath>
+			<field>ОтпускаСотрудников</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>МоментВремени</dataPath>
+			<field>МоментВремени</field>
+		</field>
+		<query>ВЫБРАТЬ 
+       BKM_ГрафикОтпусков.Ссылка, 
+       BKM_ГрафикОтпусков.ПометкаУдаления, 
+       BKM_ГрафикОтпусков.Номер, 
+       BKM_ГрафикОтпусков.Дата, 
+       BKM_ГрафикОтпусков.Проведен, 
+       BKM_ГрафикОтпусков.Год, 
+       BKM_ГрафикОтпусков.Комментарий, 
+       BKM_ГрафикОтпусков.ОтпускаСотрудников.*, 
+       BKM_ГрафикОтпусков.МоментВремени
+ ИЗ 
+       Документ.BKM_ГрафикОтпусков
+ КАК 
+       BKM_ГрафикОтпусков</query>
+	</dataSet>
+</DataCompositionSchema>

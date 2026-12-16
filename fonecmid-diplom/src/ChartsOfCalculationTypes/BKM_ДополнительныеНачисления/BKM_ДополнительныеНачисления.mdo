@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ef01c3e7-9eae-434c-9a8a-2c0dd0e17a90">
+  <producedTypes>
+    <objectType typeId="12725fbe-100b-48be-97ce-41431bfd3bc3" valueTypeId="966ba18a-eb5b-4d51-953d-0099e7605f30"/>
+    <refType typeId="9b5b7ca9-7538-4289-a819-68c442739475" valueTypeId="27eb63fa-ed68-496b-ba15-595b4e7a5d39"/>
+    <selectionType typeId="36d86e3e-24a1-4d48-b9e9-9272a9494fb6" valueTypeId="fbe8f63a-261f-4189-bc92-62bd211e0ff2"/>
+    <listType typeId="f4ca9da8-4b8e-4a31-b16e-d8702764cf25" valueTypeId="e90f385d-3aef-4748-ad22-7acf651c306c"/>
+    <managerType typeId="067f1699-991d-4326-9138-9dc9b0d5653d" valueTypeId="b0225206-c5b7-43ab-9bd7-8de04049c2e9"/>
+    <displacingCalculationTypesType typeId="83ef6d29-4665-4af1-8280-d1164fe6f026" valueTypeId="1b55ca1b-4596-4221-b8c2-01df711397f2"/>
+    <displacingCalculationTypesRowType typeId="b0e1e89b-5162-490f-b1a1-f5ccd0331605" valueTypeId="10bf9bd6-6199-4c19-983e-dc76340d54a7"/>
+    <baseCalculationTypesType typeId="b3b4fbe0-91a1-4978-9a35-b8f230bbca3d" valueTypeId="0b3946c0-b7da-41cd-ad9a-8412e1bd9768"/>
+    <baseCalculationTypesRowType typeId="704d4c20-0b27-476a-8a35-c93de581cf08" valueTypeId="4e0f893d-a2dd-4a8c-9e02-38e867f5734d"/>
+    <leadingCalculationTypesType typeId="b26a01ef-bad8-48ff-b0ce-c89cdfbb616a" valueTypeId="6faddc2e-1628-4e1d-8779-0d7e3a1da537"/>
+    <leadingCalculationTypesRowType typeId="63643274-619b-45f7-b3a3-cfe3d8ec3858" valueTypeId="a6335616-4634-40ef-966f-b93fa23942a9"/>
+  </producedTypes>
+  <name>BKM_ДополнительныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дополнительные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Дополнительное начисление</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Дополнительные начисления</value>
+  </listPresentation>
+  <codeLength>9</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <predefined>
+    <items id="737a2f9a-659c-4812-bb8d-ca4e60b8dca0">
+      <name>ПремияПроцентом</name>
+      <description>Премия процентом</description>
+      <code xsi:type="core:StringValue">
+        <value>0001</value>
+      </code>
+    </items>
+    <items id="92a582fc-bb89-4578-972e-252d8ba493e4">
+      <name>ПремияФиксированная</name>
+      <description>Премия фиксированная</description>
+      <code xsi:type="core:StringValue">
+        <value>0002</value>
+      </code>
+    </items>
+  </predefined>
+</mdclass:ChartOfCalculationTypes>

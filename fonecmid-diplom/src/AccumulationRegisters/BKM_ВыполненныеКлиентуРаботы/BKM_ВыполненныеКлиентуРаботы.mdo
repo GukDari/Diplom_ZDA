@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="610c32c8-5be1-4446-a72d-e27d7c9a6d87">
+  <producedTypes>
+    <selectionType typeId="4bb0c741-521a-4541-b835-6e32d8444cc8" valueTypeId="1160ccc7-eea8-4a5a-9cbe-7cccd6ca6f6e"/>
+    <listType typeId="378e0ee0-6226-416d-8292-9f17c4a73af0" valueTypeId="87bab884-6343-4792-b509-84e3a0ea0b38"/>
+    <managerType typeId="71fa8256-3bb0-46c4-824f-b79e54415416" valueTypeId="612f7eff-48c7-45f1-8cd4-d4fba64ef0b0"/>
+    <recordSetType typeId="600210b9-1d8d-4850-b382-506c1c3798a5" valueTypeId="6d1e4589-a302-4dc8-ae37-364d68b63797"/>
+    <recordKeyType typeId="81b6a354-a4e4-4f75-b693-ecf20c33ac3e" valueTypeId="67912720-e0d7-4e7b-a203-4623c6d46c65"/>
+    <recordType typeId="6f877a83-c7fa-4259-9273-340488c1ffd2" valueTypeId="f6179b5b-4b9b-4736-8393-18e3db6d95d2"/>
+  </producedTypes>
+  <name>BKM_ВыполненныеКлиентуРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выполненные клиенту работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <listPresentation>
+    <key>ru</key>
+    <value>Выполненные клиенту работы</value>
+  </listPresentation>
+  <resources uuid="1ef82630-331f-48b0-ae2a-8c6ef23a5d2d">
+    <name>КоличествоЧасов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество часов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>12</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="fa6c6831-2bb6-4232-96b1-7b140bbfb8e9">
+    <name>СуммаКОплате</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма к оплате</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>12</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="ec4c0c36-ed5d-4468-8756-a3b0de556475">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="45344cc7-fa5d-42ca-b105-8c5c7e377c68">
+    <name>Договор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Договор</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ДоговорыКонтрагентов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

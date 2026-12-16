@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1690b8bf-ecb0-4500-927d-29aa5c6c2c1c">
+  <producedTypes>
+    <objectType typeId="cf516845-e35c-48f5-a673-f253db55323c" valueTypeId="36a20ace-54c1-485f-a496-9c966a38cfe0"/>
+    <refType typeId="e52b4f6f-bb5c-4459-a005-0ac4f5c957f5" valueTypeId="4d05fe01-edc5-41c3-97ec-af3940b47c3c"/>
+    <selectionType typeId="2724f9c3-1bf9-4fc2-aa02-321645f659cf" valueTypeId="97da05a9-8f83-4993-bb6a-78b5877bf6c2"/>
+    <listType typeId="f04ba1c6-7ec1-4a3a-b9d9-f6e99f4873fe" valueTypeId="0573e3d8-6efd-4c96-aa07-a8935f839ce1"/>
+    <managerType typeId="05e49a6a-e73f-405e-943e-4ed34085a0da" valueTypeId="75e3e57c-61d3-4444-b107-837313bc46a9"/>
+  </producedTypes>
+  <name>ВКМ_Подразделения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подразделения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВКМ_Подразделения.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ВКМ_Подразделения.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Подразделение</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Подразделения</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="6ddb6a79-16b5-4199-9fc2-99de7440190a">
+      <name>Администрация</name>
+      <description>Администрация</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="5c598563-92d1-4046-95e5-3d5c5a8e0d75">
+      <name>ТехническийОтдел</name>
+      <description>Технический отдел</description>
+      <code xsi:type="core:StringValue">
+        <value>000000003</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

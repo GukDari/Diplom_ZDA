@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CalculationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="164b15f7-d952-4846-86d6-8926e97ab40d">
+  <producedTypes>
+    <selectionType typeId="1ad44435-8fb2-49a4-ba73-477d5346da76" valueTypeId="d527ed28-e869-4846-96f1-ec0ea0408bc7"/>
+    <listType typeId="5284f1e8-4246-45a3-8d07-e5968851c557" valueTypeId="082719e0-a5e5-411d-bcbe-9492b462ef26"/>
+    <managerType typeId="31a8bb77-db9c-4f35-b8d7-bb7b9b36e350" valueTypeId="9f12a788-394c-462e-a5e0-9d9f078348a7"/>
+    <recordSetType typeId="90cc1e3a-e34b-498c-a972-095a9c65944d" valueTypeId="f0c7129f-ec48-4e4f-95ae-c5bb77c9095b"/>
+    <recordKeyType typeId="941b5497-5035-4bc9-924a-097a0d3f4dde" valueTypeId="04760740-3146-4311-b1dd-617fe7cad4f6"/>
+    <recordType typeId="52d83865-d4de-4745-81ea-c2ed99cca6f0" valueTypeId="586c4907-e350-4a00-b19b-7b70a50a8985"/>
+    <recalcsType typeId="2f3d26b1-3bdb-489a-af6a-be177dbb0376" valueTypeId="dc2291bf-7f87-4ca6-8c03-34e1468d9697"/>
+  </producedTypes>
+  <name>BKM_Удержания</name>
+  <synonym>
+    <key>ru</key>
+    <value>Удержания</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <periodicity>Month</periodicity>
+  <basePeriod>true</basePeriod>
+  <chartOfCalculationTypes>ChartOfCalculationTypes.BKM_Удержания</chartOfCalculationTypes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <listPresentation>
+    <key>ru</key>
+    <value>Удержания</value>
+  </listPresentation>
+  <resources uuid="f0c24333-b85a-4b5d-b483-18d4fd458e7a">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="7914c2a5-38f5-48c0-b78a-5e7675572d8c">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВКМ_Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </dimensions>
+</mdclass:CalculationRegister>

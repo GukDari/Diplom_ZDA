@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4aff2716-4c0c-4935-8391-40bf60f93040">
+  <producedTypes>
+    <objectType typeId="95638f7c-005c-445b-b2e5-7762070b7ae7" valueTypeId="00c00d95-ac8a-4421-8f84-211a2b5a2926"/>
+    <refType typeId="50c92c1e-d194-456e-8d35-0eb3196d71ca" valueTypeId="9b3763bd-7003-43df-980d-fe2947ded813"/>
+    <selectionType typeId="c26196df-7ed4-4502-bc81-cb1ed918e76d" valueTypeId="89f35cf5-ea95-4cb2-b9e5-f1a7c4187feb"/>
+    <listType typeId="0156fc69-9a64-43ad-9263-8ab1759ba732" valueTypeId="5ac181f2-2e13-41ae-ad56-59fc087f8544"/>
+    <managerType typeId="0d2b560e-4abc-44b8-b235-b1a59f2af5a4" valueTypeId="794e2164-f0c0-4969-a5fa-387cb559c286"/>
+  </producedTypes>
+  <name>BKM_УведомленияТелеграммБоту</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомления телеграмм-боту</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.BKM_УведомленияТелеграммБоту.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.BKM_УведомленияТелеграммБоту.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Уведомление телеграмм-боту</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Уведомления телеграмм-боту</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="980886d3-8632-4473-b9e1-77806fa2ba8e">
+    <name>ТекстСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст сообщения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

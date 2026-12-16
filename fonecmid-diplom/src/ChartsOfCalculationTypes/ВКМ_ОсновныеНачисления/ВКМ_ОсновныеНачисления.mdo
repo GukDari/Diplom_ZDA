@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8e9a964c-fbe0-4c11-ba28-42e48e6447bf">
+  <producedTypes>
+    <objectType typeId="8f6c3992-64b0-4f03-b042-a2f2ea9fd4fa" valueTypeId="5f4554e5-5cd2-4768-959c-3a908f57b588"/>
+    <refType typeId="4d9fb57a-cb43-40dd-adcd-dda2e8b644fc" valueTypeId="7b4ba51d-1481-4d5a-8376-e617b1b6a5f7"/>
+    <selectionType typeId="fbe23862-0306-4bdd-879e-f9ba6deaf93d" valueTypeId="8e23ffc7-1252-4741-9c53-98bcb1fb8afc"/>
+    <listType typeId="058b4297-5d83-4ae0-88d2-9aa395b8d079" valueTypeId="c530d6b7-a7d3-4ad7-879b-6321eeee2c1b"/>
+    <managerType typeId="4caccc64-6558-425e-ad6d-64d1288fccef" valueTypeId="fab7ac07-9770-47b1-8f77-b7b298bf6dab"/>
+    <displacingCalculationTypesType typeId="51817e45-c840-46e1-b19c-fa14a714cfe5" valueTypeId="d897770a-465f-4457-96da-08b97f40f434"/>
+    <displacingCalculationTypesRowType typeId="4903b4d2-e7ea-4eae-b6fe-bc13d8ae3122" valueTypeId="1ccbd655-ecca-444c-b3ad-55b681c4df0e"/>
+    <baseCalculationTypesType typeId="5a45cf30-97a1-4f85-a00d-2770899d4063" valueTypeId="0b09f562-cc57-4a5a-ab2c-889f3485f535"/>
+    <baseCalculationTypesRowType typeId="b80b906c-81d2-40f0-b7ce-39942a50a4b1" valueTypeId="28a4e3ba-ba5b-4fc4-9fab-6a01ab0895a5"/>
+    <leadingCalculationTypesType typeId="6c649bac-40ff-4612-bab9-665f75119249" valueTypeId="ecb5009d-fd9b-40d6-9556-490aae414f1d"/>
+    <leadingCalculationTypesRowType typeId="9ebfbfe9-1148-4840-b764-626a447b4567" valueTypeId="03cd0a83-6ddf-4726-a002-bfd0bc97c226"/>
+  </producedTypes>
+  <name>ВКМ_ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Основное начисление</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </listPresentation>
+  <codeLength>9</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <dependenceOnCalculationTypes>OnActionPeriod</dependenceOnCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления</baseCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.BKM_ДополнительныеНачисления</baseCalculationTypes>
+  <actionPeriodUse>true</actionPeriodUse>
+  <predefined>
+    <items id="1fa8dcee-9b73-4dc0-99fe-d7f59771d7d6">
+      <name>Оклад</name>
+      <description>Оклад</description>
+      <code xsi:type="core:StringValue">
+        <value>001</value>
+      </code>
+      <displaced>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</displaced>
+    </items>
+    <items id="1db5c54a-ca01-42da-9ff7-8e725de3bd31">
+      <name>Отпуск</name>
+      <description>Отпуск</description>
+      <code xsi:type="core:StringValue">
+        <value>002</value>
+      </code>
+      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Оклад</base>
+      <base>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.ПремияПроцентом</base>
+      <base>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.ПремияФиксированная</base>
+      <leading>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Оклад</leading>
+      <leading>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.ПремияПроцентом</leading>
+      <leading>ChartOfCalculationTypes.BKM_ДополнительныеНачисления.ПремияФиксированная</leading>
+    </items>
+  </predefined>
+</mdclass:ChartOfCalculationTypes>
